@@ -1,0 +1,28 @@
+# Python / venv
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment-specific config — never commit DB creds or AWS keys
+.env
+.env.local
+.env.production
+.env.staging
+
+# AWS RDS CA bundle — not secret, but pulled at setup time, no need in git
+certs/
+
+# IDE / OS junk
+.idea/
+.vscode/
+.DS_Store
+
+# Test / coverage artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Alembic / SQLAlchemy temp
+*.db
+*.sqlite

@@ -193,7 +193,7 @@ class Patient {
       if (raw != null && raw.isNotEmpty) {
         final iso = DateTime.tryParse(raw);
         if (iso != null) return iso;
-        final m = RegExp(r'^(\d{1,2})/(\d{1,2})/(\d{4})\$').firstMatch(raw);
+        final m = RegExp('^(\\d{1,2})/(\\d{1,2})/(\\d{4})\$').firstMatch(raw);
         if (m != null) {
           return DateTime(
             int.parse(m.group(3)!),

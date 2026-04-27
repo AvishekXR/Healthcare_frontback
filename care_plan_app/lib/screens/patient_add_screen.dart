@@ -132,7 +132,9 @@ class _AddPatientScreenState extends State<AddPatientScreen> {
                       validator: (v) {
                         final s = v?.trim() ?? '';
                         if (s.isEmpty) return 'ACES ID is required';
-                        if (!RegExp(r'^\d{9}\$').hasMatch(s)) {
+                        // Use a non-raw string so $ ends the regex (anchor),
+                        // not a literal $ char.
+                        if (!RegExp('^\\d{9}\$').hasMatch(s)) {
                           return 'Must be exactly 9 digits';
                         }
                         return null;

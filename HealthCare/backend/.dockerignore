@@ -1,0 +1,56 @@
+# =====================================================================
+# Files NEVER copied into the docker image.
+# Mirrors .gitignore plus image-specific exclusions.
+# =====================================================================
+
+# ---- Secrets / runtime config ----
+# .env is mounted at runtime via `--env-file` or the ECS task-def's
+# secret manager bindings. NEVER bake credentials into the image.
+.env
+.env.local
+.env.production
+.env.staging
+*.pem
+*.key
+secrets.json
+aws-exports.dart
+
+# ---- Local certs directory (RDS bundle is downloaded during build) ----
+certs/
+
+# ---- Python build / dev artefacts ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# ---- Dev-only helpers (not needed in the production image) ----
+seed_user.py
+scripts/local-*
+
+# ---- Tests (optional — keep if you run pytest inside the container) ----
+tests/
+
+# ---- IDE / OS noise ----
+.idea/
+.vscode/
+.git/
+.gitignore
+.gitattributes
+.DS_Store
+Thumbs.db
+
+# ---- Docs (kept on the host repo, not needed in the image) ----
+docs/
+*.md
+README*

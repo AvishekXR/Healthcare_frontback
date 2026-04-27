@@ -129,6 +129,15 @@ RUN set -eux; \
         "https://github.com/krallin/tini/releases/download/${TINI_VERSION}/tini-${tini_arch}"; \
     chmod +x /tmp/tini
 
+# Fetch the AWS RDS global CA bundle so the runtime image can verify
+# TLS to RDS Postgres with `sslmode=verify-full` / `ssl=verify-full`.
+# This is a public, non-secret artefact updated by AWS on a fixed cadence;
+# bundle it at build time rather than at runtime so containers never
+# need outbound HTTPS to truststore.pki.rds.amazonaws.com just to start.
+RUN mkdir -p /tmp/rds-certs \
+ && curl -fsSL -o /tmp/rds-certs/global-bundle.pem \
+        https://truststore.pki.rds.amazonaws.com/global/global-bundle.pem
+
 
 # ---------------------------------------------------------------------------
 # Stage 2 — runtime
@@ -165,10 +174,16 @@ RUN apt-get update \
  && rm -rf /var/lib/apt/lists/* \
  && apt-get clean
 
-# Copy venv and tini from the builder. Ownership is root:root; the app
-# user only needs read+execute, which is the default for /opt/venv.
+# Copy venv, tini, and RDS CA bundle from the builder. Ownership stays
+# root:root; the app user only needs read+execute, which is the default
+# for /opt/venv and the certs directory.
 COPY --from=builder /opt/venv /opt/venv
 COPY --from=builder /tmp/tini /usr/local/bin/tini
+# RDS TLS root for verify-full Postgres connections. Kept in /tmp until
+# we move it into ${APP_HOME}/certs/ together with the rest of the app
+# (so a relative `sslrootcert=certs/global-bundle.pem` works regardless
+# of where Alembic / the worker is invoked from).
+COPY --from=builder /tmp/rds-certs/global-bundle.pem /tmp/rds-certs/global-bundle.pem
 
 # Create the non-root user. Fixed UID/GID so volume permissions are
 # predictable across environments (ECS, EKS, local docker-compose).
@@ -186,6 +201,15 @@ RUN groupadd --system --gid 10001 samni \
 # with a read-only root filesystem.
 WORKDIR ${APP_HOME}
 COPY --chown=root:samni . ${APP_HOME}
+
+# Drop the RDS CA bundle into ${APP_HOME}/certs/ so a relative
+# `sslrootcert=certs/global-bundle.pem` (used by DATABASE_URL_SYNC)
+# resolves regardless of the working directory the worker / Alembic
+# runs from.
+RUN mkdir -p ${APP_HOME}/certs \
+ && cp /tmp/rds-certs/global-bundle.pem ${APP_HOME}/certs/global-bundle.pem \
+ && chown -R root:samni ${APP_HOME}/certs
+
 RUN find ${APP_HOME} -type d -exec chmod 550 {} + \
  && find ${APP_HOME} -type f -exec chmod 440 {} + \
  && chmod 550 /usr/local/bin/tini
