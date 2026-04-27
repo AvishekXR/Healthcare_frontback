@@ -1,0 +1,513 @@
+
+
+|RESIDENT NAME                     |PROVIDER NAME                                     |
+|Peter Freeman                     |Rising Yog  AFH                                   |
+|CURRENT DATE                      |DATE ENTERED     |DATE DISCHARGED                |
+|01/01/2026                        |11/09/2022       |                               |
+|DATE OF BIRTH       |AGE          |SSN              |PRIMARY LANGUAGE               |
+|5/9/1965            |60           |771-55-0000      |English                        |
+|NAME & ADDRESS OF INTERESTED PARTY (GUARDIAN, POA,   |HOME PHONE                     |
+|FAMILY)                                              |425-999-0000                   |
+|Freeman John (Son), Nicole (Friend 301-200-0000)     |                               |
+|NAME OF CASE MANAGER:  Cynthia Hung                  |WORK PHONE                     |
+|                                                     |206-333-0000                   |
+|NAME OF PHYSICIAN OR MEDICAL GROUP|PHONE            |FAX                            |
+|                                  |206-508-0000     |855-666-0000                   |
+|Harmony Cares medical group       |                 |                               |
+|PHARMACY NAME                     |PHONE            |FAX                            |
+|Ready meds Pharmacy               |425-251-0000     |425-251-0000                   |
+|NAME OF DENTIST OR DENTAL GROUP   |PHONE            |FAX                            |
+|ADVANCE DIRECTIVE   | YES   |NO   |IF YES, SPECIFY TYPE(S)                           |
+|                    |       |     |POLTS Form in client chart.                       |
+|LEGAL DOCUMENTS     |YES    |NO   |IF YES, SPECIFY TYPE(S)                           |
+|CURRENT MEDICAL STATUS:  Cncephalopathy NOS, Bipolar disorder, hypertension, urinary |
+|tract infection, insomnia NOS, thiamine defic, BPH/W/O urinary obs, Hx of alcoholism,|
+|coitn influ, Health Nec, adult neglect nutrition, depression, cramp in limb, altered |
+|mental status, dehydration, hypocalecemia, mild cognitive impairment, dementia other |
+|than Alzheimer's disease                                                             |
+|                                                                                     |
+|MEDICAL HISTORY:  12/21/2019 Hospital, 08/06/20 Etoh related Dementia. 11/4/20       |
+|Hospitalized for suicidal ideation.                                                  |
+|                                                                                     |
+|                            |YES  |NO    |COMMENTS                                   |
+|SPECIALTY NEEDS             |     |      |                                           |
+|DEMENTIA                    |     |      |                                           |
+|MENTAL HEALTH               |     |      |                                           |
+|DEVELOPMENTAL DISABILITY    |     |      |                                           |
+|EMERGENCY EVACUATION                                                 |YES    |NO     |
+|INDEPENDENT  |Resident is Physically & mentally capable of safely    |       |       |
+|             |getting out of the home without the assistance of      |       |       |
+|             |another individual or the use of mobility aids.  (The  |       |       |
+|             |resident is considered independent if capable of       |       |       |
+|             |getting out after one verbal cue)                      |       |       |
+|ASSISTANCE   |Resident Is not physically or mentally capable of      |       |       |
+|REQUIRED     |getting out of the house without assistance from       |       |       |
+|             |another individual or mobility aids.                   |       |       |
+|SPECIAL INSTRUCTIONS: Client is Total dependence 1 person assist with Hoyer transfer.|
+|Client uses Hoyer and sling to transfer. Help client to get on wheel chair; Propel   |
+|wheel chair to safe location. Assist client to get out to safe location.             |
+|                                                                                     |
+|CARE AND SERVICES                           |RESIDENT STRENGTHS/WHAT RESIDENT|WHAT PROVIDER/CAREGIVER/SUPPORT    |
+|                                            |PREFERS TO DO INDEPENDENTLY     |PERSON DOES/WHEN & HOW             |
+|COMMUNICATION:             |     |          |                                                                    |
+|SPEECH/HEARING/VISION      |Yes  |No        |                                                                    |
+|Problems with speech       |     |          |there is no problem on speech,  | Speak clearly, softly. Give simple|
+|Describe:                  |     |          |vision and hearing              |& gentle direction, give simple  & |
+|                           |     |          |                                |gentle reminders. provide telephone|
+|                           |     |          |                                |and Dial phone for client.  Take   |
+|                           |     |          |                                |message for client, Complete all   |
+|                           |     |          |                                |task for client.                   |
+|                           |     |          |                                |                                   |
+|Hearing problems           |     |          |                                |                                   |
+|Describe/aid:              |     |          |                                |                                   |
+|Visual problems            |     |          |                                |                                   |
+|Describe/aid:              |     |          |                                |                                   |
+|Telephone Use                               |                                |                                   |
+|Independent   Assistance   Dependent        |                                |                                   |
+|Language:    English                        |                                |                                   |
+|Describe                                    |                                |                                   |
+|MEDICATION MANAGEMENT:                      |                                                                    |
+|Self Administration  (Check all that apply) |                                                                    |
+|  Oral              |  Sprays               |                                |                                   |
+|Topical             |Injections             |                                |                                   |
+|Eye drops/ointments |Allergy Kits           |                                |                                   |
+|Inhalers            |Keep Own Meds          |                                |                                   |
+|                    |                       |                                |                                   |
+|                    |                       |                                |                                   |
+|SELF MEDICATION W/ASSISTANCE                |                                                                    |
+|  Oral              |  Sprays               |                                |                                   |
+|Topical             |Allergy Kits           |                                |                                   |
+|Eye drops/ointments |Meds Organizer         |                                |                                   |
+|Inhalers            |Equipment:             |                                |                                   |
+|CARE AND SERVICES                           |RESIDENT STRENGTHS/WHAT RESIDENT|WHAT PROVIDER/CAREGIVER/SUPPORT    |
+|                                            |PREFERS TO DO INDEPENDENTLY     |PERSON DOES/WHEN & HOW             |
+|ADMINISTRATION                              |                                                                    |
+|Nurse Delegated?    |  Yes   |  No          |                                                                    |
+|  Oral              |  Sprays               |Client is cooperative           |Revie MAR and Nd notes for         |
+|Topical             |Allergy Kits           |                                |medication administration. Wash    |
+|Eye drops/ointments |Meds Organizer         |                                |your hand put on gloves. Pull out  |
+|Oxygen use          |Equipment:             |                                |all medication in cup bowl, crush  |
+|                    |                       |                                |all medication except pressure     |
+|                    |                       |                                |vision AERDS and Finasteride 5 mg  |
+|                    |                       |                                |tablet. Vitamin D.  He likes to see|
+|                    |                       |                                |this meds whole; put whole capsule |
+|                    |                       |                                |and tablet in pudding including    |
+|                    |                       |                                |crushed, mix in pudding, Spoon     |
+|                    |                       |                                |medication in to the mouth. Give   |
+|                    |                       |                                |juice or water afterward. put      |
+|                    |                       |                                |inhaler in to the mouth ask to take|
+|                    |                       |                                |deep breath and press inhaler so he|
+|                    |                       |                                |can take in to the lungs.  Have    |
+|                    |                       |                                |client rinse his mouth after taking|
+|                    |                       |                                |brio inhaler.  Administer topical  |
+|                    |                       |                                |medication and eye drops for       |
+|                    |                       |                                |client. Inform each medication     |
+|                    |                       |                                |given, reorder medications, report |
+|                    |                       |                                |adverse reactions. Document        |
+|                    |                       |                                |medication given.                  |
+|Injections  Yes   No|If yes:                |                                |                                   |
+|                    |Surrogate              |                                |                                   |
+|                    |By family              |                                |                                   |
+|                    |Licensed professional  |                                |                                   |
+|Medication plans when resident not in home: |                                |                                   |
+|Person has to be able to administer all     |                                |                                   |
+|medication. Educate rights of medications.  |                                |                                   |
+|Provide medications for the time client     |                                |                                   |
+|going out. Give client call and record      |                                |                                   |
+|medication taken.                           |                                |                                   |
+|TREATMENT/PROGRAMS/THERAPIES                |                                |Apply oxygen 4 to 5 liter/M via    |
+|                                            |                                |Nasal canula. Change cannula every |
+|                                            |                                |Week and change other oxygen tubing|
+|                                            |                                |every month. Call Norco for oxygen |
+|                                            |                                |supplies. Client uses CPAP machine |
+|                                            |                                |for sleep. Change CPAP mask        |
+|                                            |                                |cushions monthly, or sooner as     |
+|                                            |                                |needed mask frame and tubing every |
+|                                            |                                |3 months or sooner and as needed   |
+|                                            |                                |and the headgear every 6 months or |
+|                                            |                                |sooner and as needed.              |
+|                                            |                                |                                   |
+|                                            |                                |Assist with playing Uno game and   |
+|                                            |                                |other card game, Assist finding    |
+|                                            |                                |music on you tube, assist for root |
+|                                            |                                |beer float.                        |
+|                                            |                                |                                   |
+|Health issues to monitor:        |Yes  |No   |                                |                                   |
+|Oxygen Use                       |     |     |                                |                                   |
+|Pain                             |     |     |                                |                                   |
+|Weight Loss/Gain                 |     |     |                                |                                   |
+|Programs the resident attends, such as adult|                                |                                   |
+|day health                                  |                                |                                   |
+|Clients participates in meaningful day      |                                |                                   |
+|program and engages in activities he likes. |                                |                                   |
+|Client likes Passive range of Motion (PROM) |                                |                                   |
+|twice daily.                                |                                |                                   |
+|Nursing Consultation/Treatments  |Yes  |No   |                                |                                   |
+|RN Delegation                    |     |     |                                |                                   |
+|What tasks:  medication administration      |                                |                                   |
+|Consent                          |     |     |                                |                                   |
+|Physical Enablers:                          |                                |                                   |
+|CARE AND SERVICES                           |RESIDENT STRENGTHS/WHAT RESIDENT|WHAT PROVIDER/CAREGIVER/SUPPORT    |
+|                                            |PREFERS TO DO INDEPENDENTLY     |PERSON DOES/WHEN & HOW             |
+|PSYCH/SOCIAL/COGNITIVE STATUS    |Yes  |No   |What resident does              |Describe specific non-medication   |
+|                                 |     |     |Describe behaviors - be         |(behavioral/environmental)         |
+|                                 |     |     |specific: easily                |interventions to address the       |
+|                                 |     |     |irritable/agitated requiring    |symptoms:                          |
+|                                 |     |     |intervention, Extreme/rapid mood|Avoid surprises, simplify the      |
+|                                 |     |     |swings, Hallucinations, In      |environment, Do not argue, provide |
+|                                 |     |     |appropriate toileting/menses, in|reassurance, redirect to another   |
+|                                 |     |     |appropriate verbal noises casing|topic or activities, remind client |
+|                                 |     |     |distress to others; intentional |to take medication if he has, speak|
+|                                 |     |     |self-injuries; resistive to care|slowly and simply, Engage in       |
+|                                 |     |     |with worlds/gestures, sexual    |activities, talk to client, explain|
+|                                 |     |     |acting out                      |what are appropriate and in        |
+|                                 |     |     |                                |appropriate behaviors, set limits, |
+|                                 |     |     |                                |provide privacy, reports changes to|
+|                                 |     |     |                                |doctors, assist client to organize |
+|                                 |     |     |                                |his day, do not argue, provide safe|
+|                                 |     |     |                                |environment. Provide a consistent  |
+|                                 |     |     |                                |daily routine, explore comfort     |
+|                                 |     |     |                                |measures (warm blanket, back rub   |
+|                                 |     |     |                                |and providing food etc.) when      |
+|                                 |     |     |                                |client goes out make sure client is|
+|                                 |     |     |                                |safe. Stay with client all the     |
+|                                 |     |     |                                |time.                              |
+|                                 |     |     |                                |                                   |
+|                                 |     |     |                                |                                   |
+|                                 |     |     |                                |                                   |
+|                                 |     |     |                                |                                   |
+|                                 |     |     |                                |                                   |
+|                                 |     |     |                                |                                   |
+|                                 |     |     |                                |                                   |
+|                                 |     |     |                                |                                   |
+|                                 |     |     |                                |                                   |
+|                                 |     |     |                                |                                   |
+|                                 |     |     |                                |                                   |
+|                                 |     |     |                                |                                   |
+|                                 |     |     |                                |                                   |
+|                                 |     |     |                                |                                   |
+|                                 |     |     |                                |                                   |
+|                                 |     |     |                                |                                   |
+|                                 |     |     |                                |                                   |
+|                                 |     |     |                                |                                   |
+|                                 |     |     |                                |                                   |
+|                                 |     |     |                                |                                   |
+|                                 |     |     |                                |                                   |
+|Sleep disturbance                |     |     |                                |                                   |
+|Memory impairment (Short-term)   |     |     |                                |                                   |
+|Memory impairment (Long-term)    |     |     |                                |                                   |
+|Decision making                  |     |     |                                |                                   |
+|Disruptive behavior              |     |     |                                |                                   |
+|Assaultive                       |     |     |                                |                                   |
+|Resistive                        |     |     |                                |                                   |
+|Depression                       |     |     |                                |                                   |
+|Anxiety                          |     |     |                                |                                   |
+|Disorientation                   |     |     |                                |                                   |
+|Wandering in home                |     |     |                                |                                   |
+|Exit seeking                     |     |     |                                |                                   |
+|Hallucinations                   |     |     |                                |                                   |
+|Delusions                        |     |     |                                |                                   |
+|If yes, describe: delusion with  |     |     |                                |                                   |
+|day and night, delusion with     |     |     |                                |                                   |
+|having female roommate. E.g. Can |     |     |                                |                                   |
+|I have female roommate, can I    |     |     |                                |                                   |
+|have female caregiver only.      |     |     |                                |                                   |
+|Requires psychopharmacological   |     |     |                                |                                   |
+|medications                      |     |     |                                |                                   |
+|                                 |     |     |                                |                                   |
+|If yes, describe symptoms for    |     |     |                                |                                   |
+|each medication: Aripiprazole:   |     |     |                                |                                   |
+|High risk taking sexual acting   |     |     |                                |                                   |
+|out, anhedonia, poor judgement,  |     |     |                                |                                   |
+|anger, Doxepin: prolonged        |     |     |                                |                                   |
+|sadness, irritability, anxiety,  |     |     |                                |                                   |
+|difficulties concentrating,      |     |     |                                |                                   |
+|unspecified mood disorder,       |     |     |                                |                                   |
+|Escitalopram: severe sadness,    |     |     |                                |                                   |
+|irritability, restlessness, low  |     |     |                                |                                   |
+|mood social withdrawal, anger,   |     |     |                                |                                   |
+|Lethargy and lack of energy,     |     |     |                                |                                   |
+|feeling guilt, lack of appetite, |     |     |                                |                                   |
+|aches and pains,  Mirtazapine:   |     |     |                                |                                   |
+|for compulsion to do something.  |     |     |                                |                                   |
+|Divalproex: being very sad and   |     |     |                                |                                   |
+|being very happy, mood swing.    |     |     |                                |                                   |
+|UNIVERSAL PRECAUTIONS            |     |     |                                |Caregiver will use latex/plastic   |
+|                                 |     |     |                                |gloves when in contact with any    |
+|                                 |     |     |                                |secretions to prevent spread of    |
+|                                 |     |     |                                |infection.  Thorough hand washing  |
+|                                 |     |     |                                |with soap will be done before and  |
+|                                 |     |     |                                |after gloving.  Gloves will be put |
+|                                 |     |     |                                |on and discarded at the end of each|
+|                                 |     |     |                                |task.                              |
+|                                 |     |     |                                |                                   |
+|                                 |     |     |                                |                                   |
+|                                 |     |     |                                |                                   |
+|CARE AND SERVICES                           |RESIDENT STRENGTHS/WHAT RESIDENT|WHAT PROVIDER/CAREGIVER/SUPPORT    |
+|                                            |PREFERS TO DO INDEPENDENTLY     |PERSON DOES/WHEN & HOW             |
+|MOBILITY                                    |Client is cooperative           |Physically assist client with      |
+|In room & immediate living environment:     |                                |mobility, assist propel wheel chair|
+|Independent    Assistance     Dependent     |                                |for client, do no leave unlocked   |
+|                                            |                                |wheel chair.  Keep assisting device|
+|                                            |                                |within reach, complete all task for|
+|                                            |                                |client. Client can't walk, assist  |
+|                                            |                                |with walker for standing.          |
+|                                            |                                |                                   |
+|Outside of immediate living environment (to |                                |                                   |
+|include outdoors):                          |                                |                                   |
+|Independent    Assistance     Dependent     |                                |                                   |
+|Equipment:  wheel chair, walker             |                                |                                   |
+|Preferences/Choices:  wheel chair           |                                |                                   |
+|BED MOBILITY/TRANSFER                       |Tired to reposition in bed,     |Physically assist with positioning |
+|Independent    Assistance    Dependent      |unable transfer without assist, |in bed, monitor pressure points    |
+|                                            |unsteady during transfers.      |daily, assist repositioning as     |
+|                                            |                                |needed. Client uses Hoyer lift for |
+|                                            |                                |transfer. Make sure to put right   |
+|                                            |                                |sling and put sling correctly and  |
+|                                            |                                |check all strap are put correctly; |
+|                                            |                                |read all safety information and    |
+|                                            |                                |direction before using sling and   |
+|                                            |                                |Hoyer lift.                        |
+|                                            |                                |Change briefs/pad as needed, Care  |
+|                                            |                                |giver make sure call light in place|
+|                                            |                                |with client at all the time.  make |
+|                                            |                                |sure personal use items are in     |
+|                                            |                                |reach, wheel chair in safe place.  |
+|                                            |                                |Fall mat in place all the time at  |
+|                                            |                                |night and day. Bed in low position |
+|                                            |                                |when client in bed. Complete all   |
+|                                            |                                |task for client.  Change and       |
+|                                            |                                |Reposition client every two hours. |
+|                                            |                                |Client does not like to be bothered|
+|                                            |                                |at night if asleep.                |
+|Skin care due to inability to position self:|                                |                                   |
+|yes                                         |                                |                                   |
+|Equipment/supplies:  briefs, pads           |                                |                                   |
+|Risk for falls:  yes                        |                                |                                   |
+|Preferences:                                |                                |                                   |
+|Enablers:  call light in place with client, |                                |                                   |
+|bed in low position and fall mat in place   |                                |                                   |
+|all the time                                |                                |                                   |
+|Safety assessment, alternatives explored;   |                                |                                   |
+|how to keep resident safe:  Call light in   |                                |                                   |
+|place with client at all the time.  Make    |                                |                                   |
+|sure all personal use items are in reach.   |                                |                                   |
+|Wheel chair in safe place out of reach. fall|                                |                                   |
+|mat in place all the time. Bed in low       |                                |                                   |
+|position.                                   |                                |                                   |
+|Night time care needs:  check every 2 hours |                                |                                   |
+|for client for repositions and changing. Do |                                |                                   |
+|not wake him up if asleep. He does not like |                                |                                   |
+|to be bothered if he is asleep              |                                |                                   |
+|                                            |                                |                                   |
+|EATING                                      |Chewing and choking problems,   | Client is 1:1 feeder. Honor client|
+|Independent    Assistance     Dependent     |                                |choice. Provide mechanical soft    |
+|                                            |                                |food for client. Give, soft moist  |
+|                                            |                                |and pureed food if client likes.   |
+|                                            |                                |Likes. Client likes apple juice,   |
+|                                            |                                |provide assistance at client's     |
+|                                            |                                |request if client tries to eat,    |
+|                                            |                                |bring food to client, cut food to  |
+|                                            |                                |small pieces encourage liquids,    |
+|                                            |                                |provide soft food. Client prefers  |
+|                                            |                                |food not pureed. Ask him before    |
+|                                            |                                |grinding. Complete all task for    |
+|                                            |                                |client.  After eating clean and    |
+|                                            |                                |wipe mouth. Client likes to eat    |
+|                                            |                                |grill cheese and peanut butter with|
+|                                            |                                |his hand.                          |
+|Special diet/supplements:                   |                                |                                   |
+|Eating habits: Eats breakfast in dining     |                                |                                   |
+|room. Sometime likes to eat in bed. Likes to|                                |                                   |
+|eat hand held food by himself.              |                                |                                   |
+|Food allergies                              |                                |                                   |
+|Preferences/equipment fork, knife, spoons   |                                |                                   |
+|                                            |                                |                                   |
+|CARE AND SERVICES                           |RESIDENT STRENGTHS/WHAT RESIDENT|WHAT PROVIDER/CAREGIVER/SUPPORT    |
+|                                            |PREFERS TO DO INDEPENDENTLY     |PERSON DOES/WHEN & HOW             |
+|TOILETING/CONTINENCE ISSUES                 |Can't change pads, client       |Provide perineal care after each   |
+|Independent    Assistance     Dependent     |becomes confused. Can't go to   |toilet use, adjust clothing as     |
+|                                            |bathroom, can't ask for         |needed. Complete all task for      |
+|                                            |changing.                       |client. Follow every 1 to 2 hour   |
+|                                            |                                |changing protocol. Complete all    |
+|                                            |                                |task for client.                   |
+|Bladder incontinence  Yes     No            |                                |                                   |
+|Occasional                                  |                                |                                   |
+|Bowel incontinence     Yes     No           |                                |                                   |
+|Occasional                                  |                                |                                   |
+|Skin cares due to bowel/bladder             |                                |                                   |
+|incontinence:  provide perineal care after  |                                |                                   |
+|each toilet use                             |                                |                                   |
+|Equipment:                                  |                                |                                   |
+|Preferences:                                |                                |                                   |
+|DRESSING                                    |Can't put shoes/socks, cannot   | Dress upper body and lower        |
+|Independent    Assistance     Dependent     |dress lower extremities         |extremities, complete all dressing |
+|                                            |                                |tasks for client, offer fresh      |
+|                                            |                                |washed clothing every morning for  |
+|                                            |                                |client.                            |
+|Equipment:                                  |                                |                                   |
+|Preferences:  prefers loose clothing        |                                |                                   |
+|PERSONAL HYGIENE                            |Unware of grooming needs, can't |Save client, wash client hands and |
+|Independent    Assistance     Dependent     |do any personal hygiene task    |face with warm wash clothes, comb  |
+|                                            |                                |hair. Complete all personal hygiene|
+|                                            |                                |task for client. Client needs total|
+|                                            |                                |assistance. Complete all task for  |
+|                                            |                                |client                             |
+|Oral hygiene, including dentures:           |                                |                                   |
+|When and how often:                         |                                |                                   |
+|Preferences:                                |                                |                                   |
+|BATHING                                     |Cannot be left unattended,      |Physically assist with bathing     |
+|Independent    Assistance     Dependent     |resistive to bathing            |tasks, client prefers bed bath.    |
+|                                            |                                |wash upper body and head, wash     |
+|                                            |                                |lower extremity. Complete all      |
+|                                            |                                |bathing task for client            |
+|                                            |                                |                                   |
+|                                            |                                |                                   |
+|                                            |                                |                                   |
+|                                            |                                |                                   |
+|                                            |                                |                                   |
+|                                            |                                |                                   |
+|                                            |                                |                                   |
+|                                            |                                |                                   |
+|                                            |                                |                                   |
+|How often:  twice in a week                 |                                |                                   |
+|When:  early afternoon                      |                                |                                   |
+|Equipment:                                  |                                |                                   |
+|Preferences:  bed bath                      |                                |                                   |
+|CARE AND SERVICES                           |RESIDENT STRENGTHS/WHAT RESIDENT|WHAT PROVIDER/CAREGIVER/SUPPORT    |
+|                                            |PREFERS TO DO INDEPENDENTLY     |PERSON DOES/WHEN & HOW             |
+|BODY CARE (Foot care, skin care, nail care, |                                |Complete foot care task. Use emery |
+|range of motion, dressing changes)          |                                |board to file nail. Client gets    |
+|Independent    Assistance     Dependent     |                                |podiatrist regularly, provide nail |
+|                                            |                                |care, provide range of motion twice|
+|                                            |                                |as needed. Complete skin checks    |
+|                                            |                                |every day. Client has scratching   |
+|                                            |                                |habit, check if client scratch any |
+|                                            |                                |part of body.                      |
+|                                            |                                |                                   |
+|Foot care:  Yes     No                      |                                |                                   |
+|                                            |                                |                                   |
+|Skin care:  Yes     No                      |                                |                                   |
+|                                            |                                |                                   |
+|How often:  Everyday                        |                                |                                   |
+|Skin problems:          Yes     No          |                                |                                   |
+|                                            |                                |                                   |
+|Describe:                                   |                                |                                   |
+|Dressing changes:    Yes     No             |                                |                                   |
+|Nurse delegated:       Yes     No           |                                |                                   |
+|                                            |                                |                                   |
+|Preferences:                                |                                |                                   |
+|MANAGING FINANCES                           |                                |Assist with making phone call and  |
+|Independent    Assistance     Dependent     |                                |dial phone as needed.  Client has  |
+|                                            |                                |Payee in place.                    |
+|Who manages finances:  self                 |                                |                                   |
+|                                            |                                |                                   |
+|Financial records:                          |                                |                                   |
+|                                            |                                |                                   |
+|Preferences:                                |                                |                                   |
+|SHOPPING                                    |                                |Complete all task for client, if   |
+|Independent    Assistance     Dependent     |                                |client needs care giver complete   |
+|                                            |                                |shopping for client.               |
+|Special transportation needs:               |                                |                                   |
+|                                            |                                |                                   |
+|How often:                                  |                                |                                   |
+|                                            |                                |                                   |
+|Preferences:                                |                                |                                   |
+|                                            |                                |                                   |
+|TRANSPORTATION                              |Have care giver accompanied for |Make sure client is not left alone |
+|Independent    Assistance     Dependent     |client                          |in appointments                    |
+|Medical services:                           |                                |                                   |
+|                                            |                                |                                   |
+|Special transportation needs:               |                                |                                   |
+|                                            |                                |                                   |
+|Equipment:                                  |                                |                                   |
+|                                            |                                |                                   |
+|How often:                                  |                                |                                   |
+|                                            |                                |                                   |
+|Preferences:                                |                                |                                   |
+|ACTIVITIES/SOCIAL NEEDS                     |Excited and cooperative for     | Play Uno games and other card game|
+|Independent    Assistance     Dependent     |activities,                     |with client, Caregiver provide time|
+|Interests/Activities/Religious Activities:  |                                |to listen client if he likes to    |
+|                                            |                                |talk about his feeling, play chess,|
+|                                            |                                |assist with finding music for      |
+|Social/Cultural Traditions/Preferences:     |                                |client, arrange movie and root beer|
+|Used t be an underwriter for insurance, born|                                |float at evening time for client   |
+|in Dallas Texas,                            |                                |fun, Provider computer and assist  |
+|                                            |                                |finding Wikipedia, YouTube and     |
+|Family/Friends/Relationships:  Has one son  |                                |assist music he likes. Assist      |
+|and 2 daughters however no one contacted    |                                |watering in plant. Assist client to|
+|client here.                                |                                |find biography of famous persons in|
+|                                            |                                |internet.                          |
+|Employment Support:                         |                                |                                   |
+|                                            |                                |                                   |
+|Clubs/Groups/Day Health:                    |                                |                                   |
+|                                            |                                |                                   |
+|Emergency Numbers Provided:  yes            |                                |                                   |
+|                                            |                                |                                   |
+|Special Arrangements:                       |                                |                                   |
+|                                            |                                |                                   |
+|Participation Issues:                       |                                |                                   |
+|SMOKING                                     |                                |                                   |
+|Yes      No                                 |                                |                                   |
+|                                            |                                |                                   |
+|Safety Concerns:                            |                                |                                   |
+|                                            |                                |                                   |
+|Preferences:                                |                                |                                   |
+|                                            |                                |                                   |
+|CASE MANAGEMENT                             |                                |Contact the case manager when:     |
+|Cynthia Jones                               |                                |The resident needs assistive device|
+|                                            |                                |or other services to meet the needs|
+|                                            |                                |                                   |
+|                                            |                                |When you need help with the care   |
+|                                            |                                |plan                               |
+|                                            |                                |Significant changes with the       |
+|                                            |                                |condition/needs that necessitate   |
+|                                            |                                |changes with the care plan         |
+|OTHER ISSUES/CONCERNS/PROBLEMS              |Mr. Freeman likes to keep his   |Keep bedroom door locked all the   |
+|                                            |room door locked. Mr Freeman    |time for Mr. Freeman all the time. |
+|                                            |likes not to disturb him at     |                                   |
+|                                            |night while he is sleeping.  Mr.|                                   |
+|                                            |Freeman is not able to write    |                                   |
+|                                            |check                           |                                   |
+|                                            |                                |                                   |
+
+WAC 388-76-615 Negotiated Care Plan. Brief instructions based on WAC
+1) Developed within 30 days of admission based on the Assessment and the
+   Preliminary Service Plan.
+2) Describes/identifies: (a) The services to be provided; (b) Who will
+   provide the services; and (c) When and How the services will be provided.
+3) Designed to meet the Resident's Needs, Preferences, and Choices.
+4) Developed with input from the Resident and/or the Resident's
+   Representative / Surrogate Decision Maker, appropriate professionals, and
+   the case manager, if applicable
+5) Agreed to, Signed and Dated by the Resident and/or the Resident's
+   Representative / Surrogate Decision Maker, appropriate professionals, and
+   the provider.
+6) The signed copy of the plan must be given to the Case Manager if
+   Resident is receiving services paid for fully or partially by the
+   department.
+7) Reviewed and Revised: (a) at least every 12 months; (b) upon any
+   significant change in Resident's physical or mental condition; and (c)
+   upon
+8) Resident request.
+   |DATE OF ORIGINAL PLAN:                                                                                           |
+|                                                                                                                 |
+|TITLE/TYPE                  |SIGNATURE                          |DATE   |REVIEW/REVISE DATE  |REVIEW/REVISE DATE  |
+|PROVIDER                    |                                   |       |                    |                    |
+|Samir Regmi                 |                                   |       |                    |                    |
+|RESIDENT                    |                                   |       |                    |                    |
+|Peter Freeman               |                                   |       |                    |                    |
+|RESIDENT REPRESENTATIVE     |                                   |       |                    |                    |
+|RESIDENT REPRESENTATIVE     |                                   |       |                    |                    |
+|SURROGATE DECISION MAKER    |                                   |       |                    |                    |
+|CASE MANAGER                |                                   |       |                    |                    |
+|SOCIAL WORKER               |                                   |       |                    |                    |
+|HEALTH PROFESSIONAL         |                                   |       |                    |                    |
+|OTHER:                      |                                   |       |                    |                    |
+|OTHER:                      |                                   |       |                    |                    |
+
+The person signing writes the date s/he actually read and agreed to the
+plan.  If the participant has verbally agreed to the plan, the provider
+should note below:  (a) the name and role of the participant; (b) the date
+the participant had the plan to read to them; and (c) what if any changes
+the participant recommended for the plan.
